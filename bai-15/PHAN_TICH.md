@@ -101,6 +101,4 @@ Cách này giữ thứ tự gửi của các đánh giá cùng sao và không l�
 | Hạn chế | Chậm với danh sách lớn | Phụ thuộc số sao từ 1 đến 5 |
 | Đo 10.000 đánh giá | 2548,606 ms | 0,471 ms |
 
-*Đo bằng timeit.repeat, lấy trung vị của 7 lần chạy; kết quả có thể khác tùy máy.*
-
 **Lựa chọn:** Chọn Counting Sort vì bài toán chỉ có 5 mức sao từ 1 đến 5. Thay vì phải so sánh từng đánh giá để tìm vị trí phù hợp, thuật toán chỉ cần chia đánh giá vào 5 nhóm rồi ghép các nhóm lại theo thứ tự từ 5 sao xuống 1 sao. Cách này giúp tiết kiệm thời gian khi số lượng đánh giá lớn, đồng thời vẫn giữ nguyên thứ tự gửi của những đánh giá có cùng số sao.
